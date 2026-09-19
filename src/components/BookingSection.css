@@ -101,6 +101,104 @@
   padding: 1rem;
 }
 
+.booking-direct-contact {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.direct-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.direct-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: opacity 0.2s ease;
+}
+
+.direct-email:hover {
+  opacity: 0.85;
+}
+
+.booking-error-msg {
+  background: rgba(255, 71, 87, 0.15);
+  border: 1px solid rgba(255, 71, 87, 0.4);
+  color: #ff6b81;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+/* Success Card */
+.booking-success-card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.booking-success-title {
+  font-size: 2rem;
+  color: var(--accent-gold);
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.booking-success-text {
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.booking-summary-box {
+  width: 100%;
+  padding: 1.25rem;
+  text-align: left;
+  background: rgba(5, 1, 13, 0.6);
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.booking-summary-box strong {
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-right: 0.5rem;
+}
+
+.booking-success-subtext {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+}
+
+.reset-booking-btn {
+  padding: 0.6rem 1.75rem;
+  font-size: 0.9rem;
+}
+
 @media (max-width: 992px) {
   .booking-container {
     grid-template-columns: 1fr;

@@ -30,12 +30,26 @@
 .footer-links {
   display: flex;
   gap: 2rem;
+  flex-wrap: wrap;
 }
 
 .footer-link {
   font-weight: 600;
   color: var(--text-primary);
   font-size: 1.1rem;
+}
+
+.footer-link-btn {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.footer-shows-highlight {
+  color: var(--accent-gold);
 }
 
 .footer-link:hover {

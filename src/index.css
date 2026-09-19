@@ -133,6 +133,146 @@ a:hover {
   animation: float 6s ease-in-out infinite;
 }
 
+/* Crafted Upcoming Shows Button */
+.btn-crafted-shows {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #ffbe3d 0%, #9d4edd 50%, #ffbe3d 100%);
+  background-size: 200% 200%;
+  animation: gradientBorderShift 4s ease infinite;
+  box-shadow: 0 6px 20px rgba(255, 190, 61, 0.3), 0 0 18px rgba(157, 78, 221, 0.35);
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes gradientBorderShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.btn-crafted-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem 1.75rem;
+  background: rgba(12, 4, 28, 0.94);
+  border-radius: 37px;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+  transition: background 0.3s ease;
+}
+
+.btn-crafted-shimmer {
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    rgba(255, 190, 61, 0.35),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: shimmerSweep 3.5s infinite;
+  z-index: 3;
+  pointer-events: none;
+}
+
+@keyframes shimmerSweep {
+  0% { left: -150%; }
+  35% { left: 150%; }
+  100% { left: 150%; }
+}
+
+.btn-crafted-shows:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 28px rgba(255, 190, 61, 0.5), 0 0 30px rgba(157, 78, 221, 0.6);
+}
+
+.btn-crafted-shows:hover .btn-crafted-content {
+  background: rgba(22, 8, 48, 0.9);
+}
+
+.btn-crafted-shows:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+.btn-crafted-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 190, 61, 0.15);
+  border: 1px solid rgba(255, 190, 61, 0.4);
+  color: var(--accent-gold);
+}
+
+.ticket-icon {
+  color: var(--accent-gold);
+}
+
+.sparkle-float {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  color: #fff;
+  animation: pulse-glow 2s infinite;
+}
+
+.btn-crafted-text-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.btn-crafted-label {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #fff;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.btn-crafted-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-gold);
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.live-dot-pulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ff4757;
+  box-shadow: 0 0 6px #ff4757;
+  animation: blinkDot 1.5s infinite;
+}
+
 /* Ensure smooth scrolling */
 html {
   scroll-behavior: smooth;

@@ -43,8 +43,9 @@
 
 .hero-actions {
   display: flex;
-  gap: 1.5rem;
+  gap: 1.25rem;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .hero-canvas-container {

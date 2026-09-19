@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls, Environment, Float, Sparkles as DreiSparkles, Center, Text3D } from '@react-three/drei';
+import { Ticket, Sparkles } from 'lucide-react';
 import * as THREE from 'three';
 import './Hero3D.css';
 
@@ -37,7 +38,7 @@ function MagicOrb() {
   );
 }
 
-const Hero3D = () => {
+const Hero3D = ({ onNavigateToShows }) => {
   return (
     <section id="home" className="hero-section">
       <div className="hero-content container">
@@ -51,6 +52,27 @@ const Hero3D = () => {
             Experience illusions, mind-bending card tricks, and unforgettable moments with a 12-year-old prodigy redefining magic.
           </p>
           <div className="hero-actions">
+            <button 
+              className="btn-crafted-shows"
+              onClick={onNavigateToShows}
+              type="button"
+              aria-label="View Upcoming Shows"
+            >
+              <span className="btn-crafted-shimmer"></span>
+              <span className="btn-crafted-content">
+                <span className="btn-crafted-icon-wrap">
+                  <Ticket size={20} className="ticket-icon" />
+                  <Sparkles size={12} className="sparkle-float" />
+                </span>
+                <span className="btn-crafted-text-group">
+                  <span className="btn-crafted-label">Upcoming Shows</span>
+                  <span className="btn-crafted-badge">
+                    <span className="live-dot-pulse"></span>
+                    Live Tour
+                  </span>
+                </span>
+              </span>
+            </button>
             <a href="#about" className="btn-primary">Discover More</a>
             <a href="#booking" className="btn-outline">Book a Show</a>
           </div>
