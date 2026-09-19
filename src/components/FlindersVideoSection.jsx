@@ -24,7 +24,7 @@ const FlindersVideoSection = ({ onNavigateToShows }) => {
         <h3 className="section-subtitle">Live In Action</h3>
       </div>
       <h2 className="section-title text-center">
-        Flinders Street <span className="glow-text-gold">Magic</span>
+        Magic <span className="glow-text-gold">Prediction</span>
       </h2>
       <p className="video-section-desc text-center">
         Witness raw, uncut street magic recorded live in Melbourne. Real reactions, genuine astonishment, and mind-bending sleight of hand.
