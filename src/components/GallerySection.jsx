@@ -3,6 +3,7 @@ import photo1 from '../assets/photo1.jpg'; // Cirque
 import photo2 from '../assets/photo2.jpg'; // Beach
 import photo3 from '../assets/photo3.jpg'; // Grass
 import photo4 from '../assets/yair_magical_portrait.png'; // Award
+import trophies from '../assets/trophies.jpeg'; // Trophies
 import { Camera } from 'lucide-react';
 import './GallerySection.css';
 
@@ -43,6 +44,13 @@ const GallerySection = () => {
             <div className="glass-inner">
               <img src={photo2} alt="Yair performing magic outdoors on rocks" className="photo-img" />
               <div className="photo-caption">Magic by the Coast</div>
+            </div>
+          </div>
+
+          <div className="gallery-item tilt-right glass-panel gallery-item--center">
+            <div className="glass-inner">
+              <img src={trophies} alt="Yair's magic trophies: Australian Junior Champion of Magic second and third place, and Best of Fringe Magic 2026 Best Junior Performance" className="photo-img photo-img--trophies" />
+              <div className="photo-caption">Championship Trophies</div>
             </div>
           </div>
 

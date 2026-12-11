@@ -76,6 +76,17 @@
   background: transparent;
 }
 
+/* Odd last item: center across both columns */
+.gallery-item--center {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 1.5rem);
+}
+
+.photo-img--trophies {
+  object-position: center 75%;
+}
+
 /* Hover Effects - Straighten out and zoom */
 .gallery-item:hover {
   transform: scale(1.05) rotate(0deg) translateY(-10px);
@@ -95,6 +106,10 @@
     gap: 2.5rem;
   }
   
+  .gallery-item--center {
+    width: 100%;
+  }
+
   .tilt-right, .tilt-left {
     transform: none;
   }
